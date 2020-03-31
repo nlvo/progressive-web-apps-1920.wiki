@@ -20,4 +20,4 @@ As the application is quite small and even when I set the network condition at s
 A few things I learned were what initial view is, because who hasn't stared at a blank page while sitting in the train. How all these things like performances, SEO, accessibility had to do with one and another. But most importantly which steps the browser takes in order to render _one_ page.
 
 # Conclusion
-Last but not least, I do believe that I've pushed my boundaries as far as I can tell. Especially with things like rendering serverside but also a bit clientside. And things like Service Worker and Critical rendering path is something I would've never even thought about but how cool is it to be able, to install your own web app and eventually use it offline.
+Last but not least, I do believe that I've pushed my boundaries as far as I can tell. Especially with things like rendering serverside but also a bit clientside. And things like Service Worker and Critical rendering path is something I would've never even thought about but how cool is it to be able, to install your own web app and eventually use it offline. And it is also responsive!
