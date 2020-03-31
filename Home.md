@@ -1,2 +1,5 @@
-### 📃information
-[cmda-minor-web/progressive-web-apps-1920](https://github.com/cmda-minor-web/progressive-web-apps-1920)
+In this wiki you'll find things that I believe aren't meant to be in the readme.
+## Table of Contents
+* [Feedback/question week 2](https://github.com/nlvo/progressive-web-apps-1920/wiki/Week-2---Progressive-Web-App-%F0%9F%9A%80%7C-Feedback)
+* [Critical Rendering Path](https://github.com/nlvo/progressive-web-apps-1920/wiki/Critical-Rendering-Path-%F0%9F%93%89)
+* [Conclusion](https://github.com/nlvo/progressive-web-apps-1920/wiki/Overall-conclusion)
