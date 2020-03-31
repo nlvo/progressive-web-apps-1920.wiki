@@ -10,7 +10,7 @@ Most of the application is rendered server side, the reason being that it will w
 I found a great explanation/image on [medium](https://medium.com/walmartlabs/the-benefits-of-server-side-rendering-over-client-side-rendering-5d07ff2cefe8)
 ![clientside rendering waiting time](https://miro.medium.com/max/1400/1*jJkEQpgZ8waQ5P-W5lhxuQ.png)
 
-In the last week I had a little bit time left so I tried my hand at client side rendering, well I think I did? If the user visits the Comic Overview page they'll see the 10 most recent comic books. And if they would like to see more they can. And this is accomplished by fetching new data from the server, which then returns a rendered section with 10 new comic books.
+In the last week I had a little bit time left so I tried my hand at client side rendering, well I think I did? If the user visits the [Comic Overview page](https://marvel.nlvo.now.sh/comics) they'll see the 10 most recent comic books. And if they would like to see more they can. And this is accomplished by fetching new data from the server, which then returns a rendered section with 10 new comic books.
 
 ## Service Worker
 From what I understand is it an extra layer in order for users to use your application offline and have push notifications. So it will act more like a native app. Unfortunately this is how far I got, with service worker. I would've loved to add the offline option, which isn't that of a necessity because the data will only update once a week (the comic page, the rest barely change if it change at all).
